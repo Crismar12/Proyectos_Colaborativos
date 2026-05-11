@@ -1,363 +1,169 @@
-# 🚀 Integración Proyectos
+# 🚀 Project Integration
 
-Una plataforma moderna y robusta para la **gestión colaborativa de proyectos**, diseñada con **Spring Boot** y arquitectura web escalable. Permite a los usuarios crear, organizar y colaborar en proyectos con múltiples tecnologías.
-
----
-
-## ✨ Características Principales
-
-- 🔐 **Sistema de Autenticación Seguro** - Login y registro con encriptación BCrypt
-- 👤 **Gestión de Perfiles** - Control de usuarios y roles
-- 📋 **Creación de Proyectos** - Crea y administra tus proyectos fácilmente
-- 🏷️ **Tecnologías Personalizables** - Etiqueta tus proyectos con las tecnologías utilizadas
-- 👥 **Colaboración en Equipo** - Agrupa miembros a tus proyectos
-- 🔍 **Búsqueda Avanzada** - Encuentra proyectos por palabras clave
-- 📱 **Interfaz Responsive** - Diseño adaptable a todos los dispositivos
-- 🗄️ **Base de Datos Robusta** - Esquema relacional bien estructurado con PostgreSQL
+A modern and robust platform for **collaborative project management**, designed with **Spring Boot** and a scalable web architecture. It allows users to create, organize, and collaborate on projects using multiple technologies.
 
 ---
 
-## 🛠️ Tecnologías Utilizadas
+## ✨ Main Features
+
+- 🔐 **Secure Authentication System** - Login and registration with BCrypt encryption
+- 👤 **Profile Management** - User and role control
+- 📋 **Project Creation** - Easily create and manage your projects
+- 🏷️ **Customizable Technologies** - Tag your projects with the technologies used
+- 👥 **Team Collaboration** - Group members for your projects
+- 🔍 **Advanced Search** - Find projects by keywords
+- 📱 **Responsive Interface** - Design adapts to all devices
+- 🗄️ **Robust Database** - Well-structured relational schema with PostgreSQL
+
+---
+
+## 🛠️ Technologies Used
 
 ### Backend
-- **Java 21** - Lenguaje de programación principal
-- **Spring Boot 3.5.6** - Framework web moderno
-- **Spring Security** - Autenticación y autorización
-- **Spring Data JPA** - ORM para acceso a base de datos
-- **Hibernate** - Mapeo objeto-relacional
-- **Lombok** - Reducción de boilerplate
+- **Java 21** - Language Main Programming Framework
+- **Spring Boot 3.5.6** - Modern web framework
+- **Spring Security** - Authentication and authorization
+- **Spring Data JPA** - ORM for database access
+- **Hibernate** - Object-relational mapping
+- **Lombok** - Boilerplate reduction
 
 ### Frontend
-- **Thymeleaf** - Motor de plantillas
-- **HTML5 / CSS3** - Maquetación y estilos
-- **JavaScript** - Interactividad del lado del cliente
+- **Thymeleaf** - Template engine
+- **HTML5 / CSS3** - Layout and styling
+- **JavaScript** - Client-side interactivity
 
-### Base de Datos
-- **PostgreSQL** - Base de datos principal
-- **H2 Database** - Base de datos en memoria para desarrollo y testing
+### Database
+- **PostgreSQL** - Main database
+- **H2 Database** - In-memory database for development and testing
 
-### Herramientas
-- **Maven** - Gestor de dependencias y compilación
-- **Spring Boot DevTools** - Recarga en caliente durante desarrollo
+### Tools
+- **Maven** - Dependency manager and build tool
+- **Spring Boot DevTools** - Hot reload during development
 
 ---
 
-## 📋 Requisitos Previos
+## 📋 Prerequisites
 
-Antes de comenzar, asegúrate de tener instalado:
+Before starting, make sure you have the following installed:
 
-- **Java 21 JDK** o superior ([Descargar](https://www.oracle.com/java/technologies/downloads/#java21))
-- **Maven 3.8.1** o superior ([Descargar](https://maven.apache.org/download.cgi))
-- **PostgreSQL 12** o superior ([Descargar](https://www.postgresql.org/download/)) - *Opcional para desarrollo inicial*
-- **Git** ([Descargar](https://git-scm.com/))
+- **Java 21 JDK or higher (Download https://www.oracle.com/java/technologies/downloads/#java21)
+- Maven 3.8.1 or higher (Download https://maven.apache.org/download.cgi)
+- PostgreSQL 12 or higher (Download https://www.postgresql.org/download/) - *Optional for initial development*
+- Git (Download https://git-scm.com/)
 
-### Verificar Instalación
+### Verify Installation
 
 ```bash
-# Verificar Java
+# Verify Java
 java -version
 
-# Verificar Maven
+# Verify Maven
 mvn -version
 ```
 
 ---
 
-## 🚀 Instalación y Configuración
+## 🚀 Installation and Configuration
 
-### 1. Clonar el Repositorio
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/tuusuario/integracion-proyectos.git
-cd integracion-proyectos
+git clone https://github.com/yourusername/integration-projects.git
+cd integration-projects
 ```
 
-### 2. Configurar Variables de Entorno (Opcional)
+### 2. Configure Environment Variables (Optional)
 
-Para usar PostgreSQL en lugar de H2, crea un archivo `.env` en la raíz del proyecto:
+To use PostgreSQL instead of H2, create a `.env` file in the project root:
 
 ```env
 DB_HOST=localhost
 DB_PORT=5432
-DB_NAME=integracionproyectos
+DB_NAME=integrationprojects
 DB_USER=postgres
-DB_PASSWORD=tu_contraseña
+DB_PASSWORD=your_password
 ```
 
-Luego descomenta las líneas de PostgreSQL en `src/main/resources/application.properties`.
+Then uncomment the PostgreSQL lines in `src/main/resources/application.properties`.
 
-### 3. Compilar el Proyecto
+### 3. Compile the Project
 
 ```bash
 mvn clean install
 ```
 
-### 4. Ejecutar la Aplicación
+### 4. Run the Application
 
 ```bash
 mvn spring-boot:run
 ```
 
-La aplicación estará disponible en: **http://localhost:8080**
+The application will be available at: **http://localhost:8080**
 
 ---
 
-## 📖 Uso de la Aplicación
+## 📖 Using the Application
 
-### 1. Registro e Inicio de Sesión
+### 1. Registration and Login
 
-1. Accede a `http://localhost:8080/login`
-2. Haz clic en "Crear una cuenta" para registrarte
-3. Completa el formulario con nombre, email y contraseña
-4. Inicia sesión con tus credenciales
+1. Go to `http://localhost:8080/login`
+2. Click "Create an account" to register
+3. Fill out the form with your name, email, and password
+4. Log in with your credentials
 
-### 2. Crear un Proyecto
+### 2. Create a Project
 
-1. Desde el menú principal, selecciona "Crear Proyecto"
-2. Completa los detalles:
-   - Título del proyecto
-   - Descripción
-   - Estado (En desarrollo, Completado, etc.)
-   - Duración estimada
-   - Imagen de portada
-   - Selecciona las tecnologías utilizadas
+1. From the main menu, select "Create Project"
+2. Fill in the details:
 
-### 3. Gestionar Proyectos
+- Project title
 
-- **Ver mis proyectos**: Accede a "Mis Proyectos" para ver todos tus proyectos
-- **Ver detalles**: Haz clic en un proyecto para ver información completa
-- **Buscar proyectos**: Usa la barra de búsqueda para encontrar proyectos específicos
-- **Agregar miembros**: Invita a otros usuarios a colaborar en tus proyectos
+- Description
+
+- Status (In development, Completed, etc.)
+
+- Estimated duration
+
+- Cover image
+
+- Select the technologies used
+
+### 3. Manage Projects
+
+- **View my projects**: Access "My Projects" to see all your projects
+- **View details**: Click on a project to see complete information
+- **Search projects**: Use the search bar to find specific projects
+- **Add members**: Invite other users to collaborate on your projects
 
 ---
 
-## 🏗️ Estructura del Proyecto
+## 🏗️ Project Structure
 
 ```
-integracion-proyectos/
+integration-projects/
 ├── src/
-│   ├── main/
-│   │   ├── java/com/marcoswebproyectos/spring/integracionproyectos/
-│   │   │   ├── config/              # Configuración de la aplicación
-│   │   │   ├── controller/          # Controladores MVC y API REST
-│   │   │   ├── model/               # Entidades JPA
-│   │   │   ├── repository/          # Interfaces de acceso a datos
-│   │   │   ├── security/            # Configuración de seguridad
-│   │   │   ├── service/             # Lógica de negocio
-│   │   │   └── IntegracionproyectosApplication.java
-│   │   └── resources/
-│   │       ├── application.properties      # Configuración principal
-│   │       ├── application.yml             # Configuración alternativa
-│   │       ├── static/                     # CSS, JS, imágenes
-│   │       └── templates/                  # Vistas Thymeleaf
-│   └── test/                        # Tests unitarios e integración
-├── pom.xml                          # Configuración Maven
-├── schema.sql                       # Script de base de datos
-└── README.md                        # Este archivo
+│ ├── main/
+│ │ ├── java/com/marcoswebproyectos/spring/integracionproyectos/
+│ │ │ ├── config/ # Application configuration
+│ │ │ ├── controller/ # Controllers MVC and REST API
+│ │ │ ├── model/ # JPA Entities
+│ │ │ ├── repository/ # Data Access Interfaces
+│ │ │ ├── security/ # Security Configuration
+│ │ │ ├── service/ # Business Logic
+│ │ │ └── IntegracionproyectosApplication.java
+│ │ └── resources/
+│ │ ├── application.properties # Main Configuration
+│ │ ├── application.yml # Alternative Configuration
+│ │ ├── static/ # CSS, JS, images
+│ │ └── templates/ # Thymeleaf views
+│ └── test/ # Unit and integration tests
+├── pom.xml # Maven configuration
+├── schema.sql # Database script
+└── README.md # This file
 ```
 
 ---
 
-## 🔐 Sistema de Autenticación
+## 🔐 Authentication System
 
-La aplicación implementa un sistema de autenticación robusto con **Spring Security**:
-
-### Componentes Principales
-
-1. **SecurityConfig.java** - Configura reglas de acceso y encriptación BCrypt
-2. **CustomUserDetailsService.java** - Carga usuarios desde la base de datos
-3. **AuthController.java** - Maneja login y registro
-4. **Usuario.java** - Entidad con roles y permisos
-
-### Flujo de Autenticación
-
-```
-Usuario → Formulario Login → Spring Security 
-→ CustomUserDetailsService → Base de Datos 
-→ Validación Contraseña (BCrypt) → Sesión
-```
-
-## 🔌 API REST Endpoints
-
-La aplicación proporciona endpoints REST para integración con aplicaciones externas:
-
-### Proyectos
-
-```
-GET    /api/proyectos              # Listar todos los proyectos
-GET    /api/proyectos/{id}         # Obtener detalle de proyecto
-POST   /api/proyectos              # Crear nuevo proyecto
-PUT    /api/proyectos/{id}         # Actualizar proyecto
-DELETE /api/proyectos/{id}         # Eliminar proyecto
-GET    /api/proyectos/search       # Buscar proyectos
-```
-
-### Usuarios
-
-```
-GET    /api/usuarios/{id}          # Obtener perfil de usuario
-GET    /api/usuarios/{id}/proyectos # Listar proyectos del usuario
-```
-
-### Tecnologías
-
-```
-GET    /api/tecnologias            # Listar todas las tecnologías
-POST   /api/tecnologias            # Crear nueva tecnología
-```
-
----
-
-## 🗄️ Esquema de Base de Datos
-
-### Tablas Principales
-
-- **usuarios** - Información de usuarios del sistema
-- **proyectos** - Proyectos creados
-- **tecnologias** - Tecnologías disponibles
-- **miembros_proyecto** - Relación de usuarios en proyectos
-- **proyectos_tecnologia** - Relación de tecnologías en proyectos
-
-Para ver el esquema completo, consulta [schema.sql](schema.sql).
-
----
-
-## 🧪 Testing
-
-### Ejecutar Tests
-
-```bash
-# Tests unitarios
-mvn test
-
-# Tests con cobertura
-mvn test jacoco:report
-```
-
-### Archivos de Test
-
-```
-src/test/java/com/marcoswebproyectos/spring/integracionproyectos/
-└── IntegracionproyectosApplicationTests.java
-```
-
----
-
-## 📦 Construcción para Producción
-
-### Generar JAR Ejecutable
-
-```bash
-mvn clean package
-```
-
-El archivo JAR se encontrará en `target/integracionproyectos-0.0.1-SNAPSHOT.jar`
-
-### Ejecutar JAR
-
-```bash
-java -jar target/integracionproyectos-0.0.1-SNAPSHOT.jar
-```
-
----
-
-## 🔧 Configuración Avanzada
-
-### Variables de Entorno
-
-```properties
-# Base de Datos
-DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=integracionproyectos
-DB_USER=postgres
-DB_PASSWORD=contraseña
-
-# Aplicación
-SERVER_PORT=8080
-SPRING_PROFILES_ACTIVE=production
-```
-
-### Perfiles de Ejecución
-
-```bash
-# Desarrollo (H2 en memoria)
-mvn spring-boot:run -Dspring-boot.run.arguments="--spring.profiles.active=dev"
-
-# Producción (PostgreSQL)
-mvn spring-boot:run -Dspring-boot.run.arguments="--spring.profiles.active=prod"
-```
-
----
-
-## 🐛 Solución de Problemas
-
-### Problema: Puerto 8080 ya está en uso
-
-```bash
-# Cambiar puerto en application.properties
-server.port=8081
-```
-
-### Problema: Error de conexión a PostgreSQL
-
-1. Verifica que PostgreSQL esté ejecutándose
-2. Comprueba las credenciales en `.env`
-3. Usa H2 temporalmente comentando PostgreSQL en `application.properties`
-
-### Problema: Error de compilación Java
-
-Asegúrate de tener Java 21:
-
-```bash
-java -version
-# Debe mostrar "java 21.x.x"
-```
-
----
-
-## 📚 Documentación Adicional
-
-- [Sistema de Autenticación](EXPLICACION_AUTENTICACION.md)
-- [Esquema de Base de Datos](schema.sql)
-- [Spring Boot Documentation](https://spring.io/projects/spring-boot)
-- [Spring Security Guide](https://spring.io/guides/gs/securing-web/)
-
----
-
-## 🤝 Contribución
-
-Las contribuciones son bienvenidas. Para contribuir:
-
-1. Fork el proyecto
-2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
-3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
-4. Push a la rama (`git push origin feature/AmazingFeature`)
-5. Abre un Pull Request
-
----
-
-## 👨‍💻 Autor
-
-**Tu Nombre**  
-📧 Email: printza9.08@gmail.com
-🔗 GitHub: [@Crismar12](https://github.com/Crismar12)  
-
----
-
-
-## 🙏 Agradecimientos
-
-- Agradecimientos especiales a Spring Boot por este increíble framework
-- A la comunidad de desarrolladores por el soporte continuo
-- A mi institución educativa por la oportunidad de desarrollar este proyecto
-
----
-
-<div align="center">
-
-**⭐ Si este proyecto te fue útil, no olvides dejar una estrella en GitHub ⭐**
-
-Hecho con ❤️ por Francis
-
-</div>
+The application implements an authentication system
