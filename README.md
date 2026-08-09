@@ -4,6 +4,12 @@ A modern and robust platform for **collaborative project management**, designed 
 
 ---
 
+<img width="1682" height="662" alt="pro_colab" src="https://github.com/user-attachments/assets/80c33f5e-8dc0-4fb4-accc-53a329bcded1" />
+
+<img width="727" height="756" alt="pro_colab2" src="https://github.com/user-attachments/assets/6e83d608-8ce4-44f9-9dfc-5671260529a3" />
+
+
+
 ## ✨ Main Features
 
 - 🔐 **Secure Authentication System** - Login and registration with BCrypt encryption
@@ -95,7 +101,7 @@ mvn clean install
 ### 4. Run the Application
 
 ```bash
-mvn spring-boot:run
+.\mvnw spring-boot:run
 ```
 
 The application will be available at: **http://localhost:8080**
